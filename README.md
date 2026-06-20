@@ -85,3 +85,54 @@ La aplicación monolítica políglota está desplegada utilizando una combinaci�
 * **Base de Datos NoSQL:** **MongoDB Atlas** (Capa gratuita).
 * **Caché:** **Redis** gestionado en Render.
 * **Seguridad:** Variables de entorno y secretos configurados en la plataforma, sin credenciales expuestas en el código fuente.
+
+---
+
+## Guía de Ejecución Local (Entorno de Desarrollo)
+
+Para levantar el entorno completo de desarrollo de forma local, se detallan los procedimientos para correr los entornos tanto de forma nativa mediante IDEs como utilizando contenedores Docker.
+
+### 1. Backend (Spring Boot) - IntelliJ IDEA
+
+El desarrollo y depuración de la lógica de negocio se gestiona desde el backend estructurado en Kotlin.
+
+#### Opción A: Ejecución desde el IDE
+1. Abrir la carpeta raíz del backend en **IntelliJ IDEA**.
+2. Sincronizar el proyecto para descargar las dependencias definidas en el archivo de construcción de **Gradle**.
+3. Localizar la clase principal del ciclo de vida (marcada con la anotación `@SpringBootApplication`) y ejecutarla. El servicio iniciará de manera nativa y expondrá la API en el puerto `8080`.
+
+#### Opción B: Ejecución mediante Docker
+El archivo de configuración utiliza una estrategia multi-stage para compilar con Gradle 8.5 y empaquetar una imagen limpia basada en Eclipse Temurin 21 (JRE).
+
+```bash
+# Construir la imagen del backend omitiendo las pruebas unitarias
+docker build -t booklibre-backend .
+
+# Levantar el contenedor exponiendo el puerto estándar de Spring Boot
+docker run -p 8080:8080 booklibre-backend
+```
+
+### 2. Frontend (React) - Visual Studio Code
+
+La aplicación cliente se administra y edita principalmente sobre el entorno de VS Code.
+
+#### Opción A: Ejecución desde el IDE
+1. Abrir el directorio del frontend en **Visual Studio Code**.
+2. Abrir una terminal integrada e instalar las dependencias necesarias resolviendo posibles conflictos de compatibilidad:
+   ```bash
+   npm install --legacy-peer-deps
+   ```
+3. Iniciar el servidor local de desarrollo:
+   ```bash
+   npm run dev
+   ```
+4. El cliente estará accesible en el navegador en la dirección `http://localhost:5173`.
+
+#### Opción B: Ejecución mediante Docker Compose
+El entorno de desarrollo se encuentra orquestado para poder aislar la ejecución de Node.js de forma inmediata mediante contenedores ligeros basados en Alpine.
+
+```bash
+# Inicializar el stage de desarrollo (dev) integrado con Docker Compose
+docker compose up dev
+```
+Este comando mapeará el entorno de ejecución sobre el puerto `5173`. Para entornos de producción, el archivo compila de manera automatizada la carpeta de distribución (`dist`) y la monta sobre una instancia optimizada de un servidor Nginx expuesta en el puerto `80`.
