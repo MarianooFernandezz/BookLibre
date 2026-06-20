@@ -1,0 +1,39 @@
+.detail-container {
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+}
+
+.book-cover-large {
+  aspect-ratio: 2 / 3; 
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.reservation-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.reservation-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.detail-img-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1rem;
+  background: oklch(96.7% 0.003 264.542);
+  color: #000000;
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-size: 1.25rem;
+}

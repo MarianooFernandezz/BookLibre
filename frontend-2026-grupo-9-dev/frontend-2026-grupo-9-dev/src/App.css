@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap");
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+}
+
+:root {
+  --font-sans: "DM Sans", sans-serif;
+  --font-serif: "Lora", serif;
+
+  font-family: var(--font-sans);
+
+  /* --color-primary: #6d28d9; */
+  --color-primary: oklch(70.7% 0.165 254.624);
+
+  --color-primary-guardar-cambios: #00ff88bb;
+  --color-secondary-guardar-cambios: #a7f3d0;
+  --color-secondary-guardar-cambios-hover: #6ee7b7;
+  --color-primary-cancelar-cambios: #8a8888a8;
+  --color-primary-cancelar-cambios-hover: #afafaf6b;
+  --color-primary-volverAlHome-hover: #006eff56;
+  --color-background: #f1f5f9;
+  --color-background-card: #fbfbfb;
+  --color-background-blue: oklch(70.401% 0.15836 253.646 / 0.182);
+  --color-background-light-blue: oklch(70.401% 0.15836 253.646 / 0.084);
+  --color-button-blue: oklch(70.7% 0.165 254.624);
+  --color-button-dark-blue: oklch(62.3% 0.214 259.815);
+
+  --color-text-grey: #99a1af;
+  --color-text-grey-dark: #64748b;
+
+  --color-text-black: #101828;
+
+  --color-border-light-grey: #f9fafb;
+  --color-border-grey: #e5e7eb;
+}
+
+html::-webkit-scrollbar {
+  display: none;
+}
+html {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  width: 100vw;
+  height: 100vh;
+}
+
+body {
+  font-family: var(--font-sans);
+  margin: 0;
+  background-color: var(--color-background);
+
+  width: 100vw;
+  min-height: 100vh;
+}

@@ -1,0 +1,19 @@
+.form-item-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: .2em;
+}
+
+.form-item-container>input {
+    background-color: aliceblue;
+    border: 1px solid rgb(200, 200, 200);
+    border-radius: .2em;
+    padding: .5em;
+}
+
+.form-item-container>input:focus {
+    outline: none;
+    border: 1px solid #787878;
+    box-shadow: 0 0 .5em rgba(0, 0, 0, .1);
+}

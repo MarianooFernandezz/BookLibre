@@ -1,0 +1,25 @@
+.Toastify__toast {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  color: white;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  min-height: unset;
+}
+
+.Toastify__toast--success {
+  background-color: #16a34a;
+}
+
+.Toastify__toast--error {
+  background-color: #dc2626;
+}
+
+.Toastify__toast--info {
+  background-color: #2563eb;
+}
+
+.Toastify__toast-body {
+  color: white;
+  padding: 0;
+}

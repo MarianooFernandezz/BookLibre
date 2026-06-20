@@ -1,0 +1,304 @@
+/* PAGE LAYOUT */
+.reservations-page.container{
+  padding:32px;
+  max-width:1200px;
+  margin:0 auto;
+}
+@media (max-width:640px){
+  .reservations-page.container{
+    padding:20px 14px;
+  }
+}
+
+.page-title{
+  font-size:28px;
+  font-weight:800;
+  margin-bottom:6px;
+}
+
+.subtitle{
+  color:#6b7280;
+  margin-bottom:16px;
+}
+
+/* TABS */
+.tabs{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-bottom:12px;
+}
+
+.tab{
+  background:#f8fafc;
+  padding:10px 16px;
+  border-radius:12px;
+  border:1px solid #e6eef8;
+  cursor:pointer;
+  font-weight:600;
+  color:#374151;
+}
+
+.tab.active{
+  background:#ffffff;
+  color:#2563eb;
+  border-color:#c7ddff;
+  box-shadow:0 2px 6px rgba(37,99,235,0.08);
+}
+
+/* SEARCH */
+.search{
+  width:100%;
+  padding:12px 16px;
+  border-radius:999px;
+  border:1px solid #e6eef8;
+  background:#fff;
+  box-shadow:inset 0 1px 2px rgba(16,24,40,0.03);
+}
+
+/* MOCK BANNER */
+.mock-banner{
+  background:#fff7ed;
+  padding:8px;
+  border-radius:8px;
+  margin-top:12px;
+  border:1px solid #fed7aa;
+}
+
+/* GRID */
+.cards-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:24px;
+  margin-top:24px;
+}
+
+.muted{
+  color:#6b7280;
+  font-size:14px;
+}
+
+/* CARD */
+.reservation-card{
+  background:white;
+  border-radius:14px;
+  padding:16px;
+  box-shadow:0 8px 24px rgba(15,23,42,0.05);
+  border:1px solid #eef2f7;
+}
+
+.reservation-card-inner{
+  display:flex;
+  flex-direction:column;
+}
+
+/* COVER */
+.reservation-cover{
+  position:relative;
+  width:100%;
+}
+
+.reservation-cover img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(15,23,42,0.06);
+}
+
+.reservation-cover-placeholder{
+  width:100%;
+  height:220px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:1rem;
+  background:oklch(96.7% 0.003 264.542);
+  color:#000000;
+  font-family:var(--font-sans);
+  font-weight:800;
+  font-size:1rem;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(15,23,42,0.06);
+}
+
+/* BADGE */
+.reservation-cover .badge{
+  position:absolute;
+  top:10px;
+  right:10px;
+  padding:6px 10px;
+  border-radius:999px;
+  color:white;
+  font-weight:700;
+  font-size:11px;
+}
+
+.badge.active{
+  background:#3b82f6;
+}
+
+.badge.returned{
+  background:#ef4444;
+}
+
+.badge.due{
+  background:#f59e0b;
+}
+
+/* META INFO */
+.reservation-meta{
+  padding-top:12px;
+  display:flex;
+  flex-direction:column;
+}
+
+.book-title{
+  font-size:16px;
+  font-weight:800;
+  margin:0;
+}
+
+.book-author{
+  color:#6b7280;
+  font-size:13px;
+  margin-top:4px;
+}
+
+.rating-inline{
+  margin-top:6px;
+  color:#f59e0b;
+  font-weight:700;
+}
+
+/* DETAILS */
+.meta-details{
+  margin-top:10px;
+  color:#374151;
+  font-size:14px;
+}
+
+.meta-details .line{
+  margin-bottom:6px;
+}
+
+.meta-details .small{
+  color:#6b7280;
+  font-size:13px;
+}
+
+.meta-actions{
+  margin-top:12px;
+}
+
+/* BUTTONS */
+.btn-rate{
+  background:#3b82f6;
+  color:white;
+  padding:8px 12px;
+  border-radius:8px;
+  border:none;
+  cursor:pointer;
+}
+
+.btn-primary{
+  background:#2563eb;
+  color:white;
+  padding:8px 12px;
+  border-radius:8px;
+  border:none;
+  cursor:pointer;
+}
+
+.btn-secondary{
+  background:#e5e7eb;
+  color:#111;
+  padding:8px 12px;
+  border-radius:8px;
+  border:none;
+  cursor:pointer;
+}
+
+/* PAGINATION */
+.pagination{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  justify-content:center;
+  margin-top:22px;
+}
+
+.page-btn{
+  background:#fff;
+  border:1px solid #e6eef8;
+  padding:8px 10px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.page-btn.active{
+  background:#2563eb;
+  color:white;
+  border-color:#1d4ed8;
+}
+
+/* CTA */
+.cta-box{
+  margin-top:28px;
+  border:1px dashed #e6eef8;
+  padding:28px;
+  border-radius:12px;
+  text-align:center;
+  background:#fbfdff;
+}
+
+.cta-box h4{
+  margin:0;
+  font-weight:800;
+}
+
+.cta-box p{
+  color:#6b7280;
+  margin:8px 0;
+}
+
+.cta-btn{
+  background:#2563eb;
+  color:#fff;
+  padding:10px 16px;
+  border-radius:8px;
+  border:none;
+  cursor:pointer;
+}
+
+/* ERROR */
+.error{
+  background:#fee2e2;
+  color:#991b1b;
+  padding:8px;
+  border-radius:8px;
+  border:1px solid #fca5a5;
+  margin-bottom:10px;
+}
+
+/* RATING MODAL */
+.rating-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 1000;
+}
+
+.rating-panel {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+}

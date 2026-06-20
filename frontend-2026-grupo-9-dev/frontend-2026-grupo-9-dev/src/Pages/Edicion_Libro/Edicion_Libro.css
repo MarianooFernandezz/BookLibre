@@ -1,0 +1,43 @@
+.card-edicion-libro {
+    margin-top: 1em;
+}
+
+.guardar-cambios-edicion-libro {
+    background: var(--color-primary-guardar-cambios);
+    border-color: var(--color-primary-guardar-cambios);
+    box-shadow: var(--color-primary-guardar-cambios);
+    background-color: var(--color-secondary-guardar-cambios);
+    transition: all 0.2s ease-in-out;
+}
+
+.guardar-cambios-edicion-libro:hover{
+    background-color: var(--color-secondary-guardar-cambios-hover);
+    transform: translateY(-1px);
+}
+
+.cancelar-cambios-edicion-libro {
+    background: var(--color-primary-cancelar-cambios);
+    border-color: var(--color-primary-cancelar-cambios);
+    box-shadow: var(--color-primary-cancelar-cambios);
+    color: black;
+    transition: all 0.2s ease-in-out;
+}
+
+.cancelar-cambios-edicion-libro:hover {
+    background-color: var(--color-primary-cancelar-cambios-hover);
+    transform: translateY(-1px);
+}
+
+.volverAlHome-edicion-libro {
+    background: var(--color-button-dark-blue);
+    border-color: var(--color-button-blue);
+    box-shadow: var(--color-button-blue);
+    color: white;
+    transition: all 0.2s ease-in-out;
+}
+
+.volverAlHome-edicion-libro:hover {
+    background-color: var(--color-primary-volverAlHome-hover);
+    color: white;
+    transform: translateY(-1px);
+}

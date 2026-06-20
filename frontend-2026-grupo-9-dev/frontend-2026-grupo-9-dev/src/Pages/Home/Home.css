@@ -1,0 +1,21 @@
+.main-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* En desktop: sidebar de filtros + grilla lado a lado */
+@media (min-width: 1024px) {
+  .main-container {
+    flex-direction: row;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE y Edge */
+  scrollbar-width: none; /* Firefox */
+}
